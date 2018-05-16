@@ -20,27 +20,23 @@ After this, launch the executable with desired command and the corresponding arg
 **`.\sensor_initialization.exe command argument`**<br/><br/>
 
 Two options are possible for command argument:
-* **ADD**<br/>
-**`.\sensor_initialization.exe add device_name`**<br/>
+* **ADD**\
+Adds the connected device to the list under the name given as argument. Execution exemplar below\
+**`.\sensor_initialization.exe add device_name`**\
+If there is a device with the same name or the same serial number in the repository, an error message will appear like below.\
+![](https://github.com/VCL3D/VolumetricCapture/blob/master/Add.png?raw=true "Title")\
+Otherwise, a confirmation message will appear and the device should appear in the device list. After first run, the **device_repository.txt** file will be created and will be appended every time a new addition appears.\
+![](https://github.com/VCL3D/VolumetricCapture/blob/master/file.png?raw=true "Title")<br/>
 
 
 
- Choose one of the two commands provided, 
-add and update.
+* **UPDATE**\
+Updates the name of a device in the list (argument 1) to the given new name (argument 2)\
+**`.\sensor_initialization.exe update old_device_name new_device_name`**<br/>
+If there is no **old_device_name** in the list, or **new_device_name** already exists, an error message appears.\
+![](https://github.com/VCL3D/VolumetricCapture/blob/master/Update.png?raw=true "Title")<br/>
+In any other case, the device list is updated and shown.\
 
-Adding a device to the list requires the device name. If name is already taken or device serial number already exists
-in the repository, the tool will warn you about this conflict.
-![](https://github.com/VCL3D/VolumetricCapture/blob/master/Add.png?raw=true "Title")
 
-
-
-If device addition is successfull, the device information is added to the file "device_repository.txt" (created after first device entry).
-
+Here is an exemplar of the **device_repository.txt**
 ![](https://github.com/VCL3D/VolumetricCapture/blob/master/List.png?raw=true "Title")
-
-
-
-
-Updating/renaming functionality is also present. If the new name already exists in the repository, a warning is thrown.
-
-![](https://github.com/VCL3D/VolumetricCapture/blob/master/Update.png?raw=true "Title")
