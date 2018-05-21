@@ -10,12 +10,12 @@ Connect **only one** RealSense device to your computer and navigate to folder wh
 **`cd "path_to_executable_folder"`**<br/><br/>
 
 After this, launch the executable with desired command and the corresponding arguments.<br/>
-**`.\sensor_initialization.exe command argument`**<br/><br/>
+**`.\device_repository.exe command argument`**<br/><br/>
 
 Two options are possible for command argument:
 * **ADD**\
 Adds the connected device to the list under the name given as argument. Execution exemplar below\
-**`.\sensor_initialization.exe add device_name`**\
+**`.\device_repository.exe add device_name`**\
 If there is a device with the same name or the same serial number in the repository, an error message will appear like below.\
 ![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/Add.png?raw=true "Title")\
 Otherwise, a confirmation message will appear and the device should appear in the device list. After first run, the **device_repository.txt** file will be created and will be appended every time a new addition appears.
@@ -24,7 +24,7 @@ Otherwise, a confirmation message will appear and the device should appear in th
 
 * **UPDATE**\
 Updates the name of a device in the list (argument 1) to the given new name (argument 2)\
-**`.\sensor_initialization.exe update old_device_name new_device_name`**<br/>
+**`.\device_repository.exe update old_device_name new_device_name`**<br/>
 If there is no **old_device_name** in the list, or **new_device_name** already exists, an error message appears.\
 ![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/Update.png?raw=true "Title")<br/>
 In any other case, the device list is updated and shown.
