@@ -2,4 +2,4 @@
 * [Home](https://github.com/VCL3D/VolumetricCapture/wiki)
 * [Capturer Setup](https://github.com/VCL3D/VolumetricCapture/wiki/Capturer-Setup)
 * [Device Repository](https://github.com/VCL3D/VolumetricCapture/wiki/Device-Repository)
-* [Remote Service] (https://github.com/VCL3D/VolumetricCapture/wiki/Remote-Service)
+* [Remote Service](https://github.com/VCL3D/VolumetricCapture/wiki/Remote-Service)
