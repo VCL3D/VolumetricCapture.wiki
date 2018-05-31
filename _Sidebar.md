@@ -1,1 +1,1 @@
-# ****Volumetric Capture Wiki****
+# **Volumetric Capture Wiki**
