@@ -1,6 +1,6 @@
 # Architecture
 For the needs of the capturing system, 4 [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html)
-,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a  high-end desktop workstation are required.
+,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a  high-end desktop workstation are required, as well as 4 tripods and mounting stations for the devices and a LAN switch.
 
 ## NUC Setup
 Our application was built and tested under Windows 10 operating system. In order to use the application, some Windows settings have to be set to each [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html) (listed below).<br />
@@ -14,6 +14,6 @@ Our application was built and tested under Windows 10 operating system. In order
 * Install remote-eye. [how to]()
 
 ## Naming the D-400 Devices
-In order to easily represent a device by an unique name instead of serial number, adding and naming every device to the repository is highly recommended. A detailed manual is present [here](https://github.com/VCL3D/VolumetricCapture/wiki/Device-Repository). 
+In order to easily represent a device by a user friendly unique name instead of serial number, adding and naming every device to the repository is highly recommended. A detailed manual is present [here](https://github.com/VCL3D/VolumetricCapture/wiki/Device-Repository). 
 
 
