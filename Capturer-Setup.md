@@ -1,6 +1,6 @@
 # Architecture
 For the needs of the capturing system, 4 [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html)
-,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a central PC are required.
+,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a  high-end desktop workstation are required.
 
 ## NUC Setup
 Our application runs under Windows 10 operating system, due to [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) requirement for hardware timestamping(auto den xreiazetai 99.5%).
