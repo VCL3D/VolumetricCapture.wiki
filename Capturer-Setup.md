@@ -6,7 +6,7 @@ For the needs of the capturing system, 4 [Intel NUC](https://www.intel.com/conte
 Our application was built and tested under Windows 10 operating system. In order to use the application, some Windows settings have to be set to each [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html) (listed below).<br />
 
 **Steps to setup [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html)** :
-* Disable Windows Update. ([how to](https://www.windowscentral.com/how-stop-updates-installing-automatically-windows-10))
+* Disable Windows Updates. ([how to](https://www.windowscentral.com/how-stop-updates-installing-automatically-windows-10))
 * Configure Local Time Zone to all devices.
 * Enable Remote Desktop. ([how to](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access))
 * Enable High Performance Settings. ([how to](https://www.howtogeek.com/240840/should-you-use-the-balanced-power-saver-or-high-performance-power-plan-on-windows/))
