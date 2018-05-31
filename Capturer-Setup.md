@@ -13,7 +13,10 @@ Our application was built and tested under Windows 10 operating system. In order
 * Disable USB power management. ([how to](https://www.windowscentral.com/how-prevent-windows-10-turning-usb-devices))
 * Install remote-eye. [how to]()
 
-## Naming the D-400 Devices
-In order to easily represent a device by a user friendly unique name instead of serial number, adding and naming every device to the repository is highly recommended. A detailed manual is present [here](https://github.com/VCL3D/VolumetricCapture/wiki/Device-Repository). 
+## Workstation Setup
+* Install service. [how to]()
+* In order to easily represent a device by a user friendly unique name instead of serial number, adding and naming every device to the repository is highly recommended. A detailed manual is present [here](https://github.com/VCL3D/VolumetricCapture/wiki/Device-Repository). 
 
 
+## Running the application
+Once all of the above steps are completed, you can launch the application which is under **volumetric_capture_beta_win64** folder at [Releases](https://github.com/VCL3D/VolumetricCapture/releases) by double clicking **volumetric_capture.exe** .
