@@ -15,7 +15,6 @@ Our application was built and tested under Windows 10 operating system. In order
 * Install remote-eye Windows Service. ([how to](https://github.com/VCL3D/VolumetricCapture/wiki/Remote-Service))
 
 ## Workstation Setup
-* Install service. [how to](https://github.com/VCL3D/VolumetricCapture/wiki/Remote-Service)
 * In order to easily represent a device by a user friendly unique name instead of serial number, adding and naming every device to the repository is highly recommended. A detailed manual is present [here](https://github.com/VCL3D/VolumetricCapture/wiki/Device-Repository). 
 
 
