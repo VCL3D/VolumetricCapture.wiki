@@ -11,8 +11,8 @@ Our application was built and tested under Windows 10 operating system. In order
 * Enable Remote Desktop. ([how to](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access))
 * Enable High Performance Settings. ([how to](https://www.howtogeek.com/240840/should-you-use-the-balanced-power-saver-or-high-performance-power-plan-on-windows/))
 * Disable USB power management. ([how to](https://www.windowscentral.com/how-prevent-windows-10-turning-usb-devices))
-* Install remote-eye Windows Service. ([how to](https://github.com/VCL3D/VolumetricCapture/wiki/Remote-Service))
-* Install remote-eye. ([how to](https://github.com/VCL3D/VolumetricCapture/wiki/Remote-Service))
+* Install remote-eye application and Remote Eye Windows Service. ([how to](https://github.com/VCL3D/VolumetricCapture/wiki/Remote-Service))
+
 
 
 ## Workstation Setup
