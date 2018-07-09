@@ -21,5 +21,3 @@ Our application was built and tested under Windows 10 operating system. In order
 
 ## Running the application
 Once all of the above steps are completed, you can launch the application which is under **volumetric_capture_beta_win64** folder at [Releases](https://github.com/VCL3D/VolumetricCapture/releases) by double clicking **volumetric_capture.exe**.
-
-![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-09_10-26-23.gif?raw=true "Service")
