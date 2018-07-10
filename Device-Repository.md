@@ -2,7 +2,7 @@
 
 This project provides an easy-to-use tool to keep track of device information in a multicamera capturing system such as,
 device name, serial number, firmware and more. So far this tool works only for RealSense D-400 Series devices.
-Executable can be found under [Realases](https://github.com/VCL3D/VolumetricCapture/releases) in this repository, in the **volumetric_capture_beta_win64.zip** zipped folder, which has to be downloaded and extracted.
+Executable can be found under [Releases](https://github.com/VCL3D/VolumetricCapture/releases) in this repository, in the **volumetric_capture_beta_win64.zip** zipped folder, which has to be downloaded and extracted.
 
 
 ## Running
