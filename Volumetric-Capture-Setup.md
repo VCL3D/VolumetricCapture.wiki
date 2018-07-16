@@ -8,6 +8,8 @@ This page describes how to setup the high-end workstation PC, in order to use th
 
 # RabbitMQ Setup
 
-The communication between the Workstation PC and the mini-PCs (Intel NUCs) is achieved by utilizing the [RabbitMQ](https://www.rabbitmq.com/) message broker. The following steps explain how to install and setup a RabbitMQ broker on the Workstation PC:
+The communication between the Workstation PC and the mini-PCs (Intel NUCs) is achieved by utilizing a [RabbitMQ](https://www.rabbitmq.com/) message broker. The following steps explain how to install and setup a RabbitMQ broker on the Workstation PC:
 
-* Download the RabbitMQ installation file from [RabbitMQ webpage](https://www.rabbitmq.com/download.html).
+* Download and install the [Erlang Compiler](http://www.erlang.org/downloads), by choosing Windows x64 Binary file.
+* Download the RabbitMQ installation file from [RabbitMQ webpage](https://www.rabbitmq.com/download.html) and install.
+* In order to estamblish communication between the different parts of the system, you will have to open a couple of port on the Windows Firewall
