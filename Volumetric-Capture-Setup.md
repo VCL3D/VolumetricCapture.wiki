@@ -17,4 +17,5 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
 
 * Additionally, you will have to open outbound connections to port: **15672**, (the same way as the previous step, but putting **15672** instead of 5672 as the port number), in order to use RabbitMQ's management interface.
 * To enable RabbitMQ's management interface follow the instructions [here](https://www.rabbitmq.com/management.html)
-* When the management plugin is enabled, you can use it by opening you web browser and typing <**your.pcs.local.ip**:**15672**>
+* When the management plugin is enabled, you can use it by opening you web browser and typing **localhost**:**15672**. The default username and password are **guest** and **guest** respectively.
+* You will have to make a new user with username: **volumetric** and password: **capture**
