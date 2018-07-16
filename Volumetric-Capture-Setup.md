@@ -23,13 +23,10 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
     * In the next window leave the **Allow Connection** option selected and hit next
     * In the next window leave everything selected and hit next
     * Repeat all the steps in order to create an **Outbound Rule** too, for the same port
-    * Finally repeat the sames steps to create an **Inbound Rule** but for port **15672**.
-    
 
-* Open Start menu and search for **Control Panel**
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-29-34.gif)
 
-* Additionally, you will have to open outbound connections to port: **15672**, (the same way as the previous step, but putting **15672** instead of 5672 as the port number), in order to use RabbitMQ's management interface.
+* Additionally, you will have to open outbound connections to port: **15672**, (the same way as the previous step, but putting **15672** instead of 5672 as the port number), in order to use RabbitMQ's management interface. This is done by following the steps described above. You just have to create a new **Inbound Rule** for port **15672**.
 * To enable RabbitMQ's management interface follow the instructions [here](https://www.rabbitmq.com/management.html)
 * When the management plugin is enabled, you can use it by opening you web browser and typing **localhost**:**15672**. The default username and password are **guest** and **guest** respectively.
 * You will have to make a new user with username: **volumetric** and password: **capture**
