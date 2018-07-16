@@ -22,6 +22,7 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
     * In **Specific local ports** text box type **5672** and hit next
     * In the next window leave the **Allow Connection** option selected and hit next
     * In the next window leave everything selected and hit next
+    * In the next window you can add a name for the rule and a description, so as to know that you created that rule, and it's not a Windows default rule. 
     * Repeat all the steps in order to create an **Outbound Rule** too, for the same port
 
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-29-34.gif)
