@@ -13,7 +13,15 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
 * Download and install the [Erlang Compiler](http://www.erlang.org/downloads), by choosing Windows x64 Binary file.
 * Download the RabbitMQ installation file from [RabbitMQ webpage](https://www.rabbitmq.com/download.html) and install.
 * In order to estamblish communication between the different parts of the system, you will have to open port: **5672** on Windows Firewall.
-\t* Open Start menu and search for **Control Panel**
+&nbsp &nbsp * Open Windows Start Menu and search for **Control Panel** 
+&nbsp &nbsp * In Control Panel open **Windows Defender Firewall**
+&nbsp &nbsp * In the left panel select **Advanced Settings**
+&nbsp &nbsp * In the left panel of the window that poped-up select **Inbound Rules**
+&nbsp &nbsp * In the right panel that appeard select **New Rule...**
+
+
+
+* Open Start menu and search for **Control Panel**
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-29-34.gif)
 
 * Additionally, you will have to open outbound connections to port: **15672**, (the same way as the previous step, but putting **15672** instead of 5672 as the port number), in order to use RabbitMQ's management interface.
