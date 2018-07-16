@@ -18,8 +18,13 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
     * In the left panel select **Advanced Settings**
     * In the left panel of the window that poped-up select **Inbound Rules**
     * In the right panel that appeard select **New Rule...**
-
-
+    * In the window that appeared select **Port** and hit **Next**
+    * In **Specific local ports** text box type **5672** and hit next
+    * In the next window leave the **Allow Connection** option selected and hit next
+    * In the next window leave everything selected and hit next
+    * Repeat all the steps in order to create an **Outbound Rule** too, for the same port
+    * Finally repeat the sames steps to create an **Inbound Rule** but for port **15672**.
+    
 
 * Open Start menu and search for **Control Panel**
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-29-34.gif)
