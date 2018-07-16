@@ -5,3 +5,9 @@ This page describes how to setup the high-end workstation PC, in order to use th
 * **RAM**: 16 GB of RAM (or more)
 * **GPU**: [Nvidia Geforce 1070](https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1070-ti/) (or better)
 * **HDD**: The Hard Disk Drive's capacity is not really an issue; it depends on the needs of each user. The recommended capacity is at least 1 TB of storage. However, a writing speed of 7200 rpm (or faster) is essential.
+
+# RabbitMQ Setup
+
+The communication between the Workstation PC and the mini-PCs (Intel NUCs) is achieved by utilizing the [RabbitMQ](https://www.rabbitmq.com/) message broker. The following steps explain how to install and setup a RabbitMQ broker on the Workstation PC:
+
+* Download the RabbitMQ installation file from [RabbitMQ webpage](https://www.rabbitmq.com/download.html).
