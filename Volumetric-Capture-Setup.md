@@ -15,4 +15,6 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
 * In order to estamblish communication between the different parts of the system, you will have to open port: **5672** on Windows Firewall.
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-29-34.gif)
 
-* Additionally, you will have to open outbound connections to port: **15672**, (the same way as the previous step, but putting 15672 instead 5672 as the port number), in order to use RabbitMQ's management interface. 
+* Additionally, you will have to open outbound connections to port: **15672**, (the same way as the previous step, but putting **15672** instead of 5672 as the port number), in order to use RabbitMQ's management interface.
+* To initialize RabbitMQ's management interface follow the instructions [here](https://www.rabbitmq.com/management.html)
+
