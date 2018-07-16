@@ -1,1 +1,1 @@
-TODO: Fill
+This page describes how to setup the high-end workstation PC, in order to use the Volumetric Capture Application
