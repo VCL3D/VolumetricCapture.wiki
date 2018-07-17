@@ -24,8 +24,7 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
     * In the next window leave everything selected and hit next
     * In the next window you can add a name for the rule and a description, so as to know that you created that rule, and it's not a Windows default rule. 
     * Repeat all the steps in order to create an **Outbound Rule** too, for the same port
-    * *The same rules for port **5672** must be done for each Intel-NUC too*
-
+    * *The same rules for port **5672** must be added to each capturer PC (Intel-NUC) also.*
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-29-34.gif)
 
 * Additionally, you will have to open outbound connections to port: **15672**, (the same way as the previous step, but putting **15672** instead of 5672 as the port number), in order to use RabbitMQ's management interface. This is done by following the steps described above. You just have to create a new **Inbound Rule** for port **15672**.
