@@ -7,6 +7,12 @@ Intel RealSense devices offer the option to externally trigger multiple devices 
 
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/gpio.png)
 
+In order to use this option you will have to assemble a set of cables that enable the **Master** device to send trigger signals to the **Slave** devices. Here is the list of materials:
+
+* Device Number x [Connector Housing](http://export.farnell.com/jst-japan-solderless-terminals/shr-09v-s-b/connector-housing-9way/dp/1679115)
+
+
+
 
 
 
