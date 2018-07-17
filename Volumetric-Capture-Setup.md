@@ -36,4 +36,5 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
     * Go to tab **Admin**
     * Go to **Add user** and type in the new user's username and password, which must be **volumetric** and **capture** respectivelly, and set the newly created user to be an **Admin** account.
     * When the new user is created, select the user from the users table in the same page, and click the **Set Permissions** button in the redirected page.
+
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-54-43.gif)
