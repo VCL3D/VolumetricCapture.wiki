@@ -11,6 +11,7 @@ In order to use this option you will have to assemble a set of cables that enabl
 
 * Device Number x [Connector Housing](http://export.farnell.com/jst-japan-solderless-terminals/shr-09v-s-b/connector-housing-9way/dp/1679115)
 
+* If you only want to use the GPIO port for external syncing between the system's devices then you need only to cables to connect a device with the other one. However, if you want to use any features that may become available by Intel (and make use of other pins of the GPIO port, that the trigger pin), then you will need 9 cables for each device-device connection. 
 
 
 
