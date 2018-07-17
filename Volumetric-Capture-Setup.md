@@ -31,4 +31,9 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
 * To enable RabbitMQ's management interface follow the instructions [here](https://www.rabbitmq.com/management.html)
 * When the management plugin is enabled, you can use it by opening you web browser and typing **localhost**:**15672**. The default username and password are **guest** and **guest** respectively.
 * You will have to make a new user with username: **volumetric** and password: **capture**
+    * In your favorite browser type: **localhost:15672**. The RabbitMQ's sign in screen will appear.
+    * Sign in as a **guest**, with username **guest** and password **guest**.
+    * Go to tab **Admin**
+    * Go to **Add user** and type in the new user's username and password, which must be **volumetric** and **capture** respectivelly, and set the newly created user to be an **Admin** account.
+    * When the new user is created, select the user from the users table in the same page, and click the **Set Permissions** button in the redirected page.
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-54-43.gif)
