@@ -7,13 +7,14 @@ In essence, it includes two independent steps in order to achieve high quality e
 
 The goal is to deliver an easily-assembled reference structure for the calibration procedure to the public. Thus, the proposed structure requires 4 low-cost and commercially available packaging boxes from the IKEA, and specifically the [JÄTTENE boxes](https://www.ikea.com/ie/en/products/small-storage-organisers/storage-boxes-baskets/j%C3%A4ttene-packaging-box-brown-art-60047151/). 
 In practice, the calibration structure could be assembled using any 4 boxes, sized 56 x 33 x 41 cm each.
+Optionally, [random noise pattern](https://github.com/VCL3D/VolumetricCapture/raw/master/doc/whitenoisepattern.png) could be glued onto the calibration boxes in order to improve the quality of the acquired depth measurements.
 
 
 ## Assembling the Calibration Structure 
 
 Since the proposed calibration structure does not require markers, users should only pay attention in placing the boxes, one on top of each other following a 90<sup>o</sup> rotational pattern, as depicted in the following pictures. Snapping is performed using each respective bottom boxes sides.
 The first image shows the assembling procedure from a diagonal perspective. For more descriptive design we use color-coded representation. The first (bottom-most) box is colored in red, the second in green, the third in blue while the last (top-most) is depicted in yellow. 
-Optionally, [random noise pattern](https://github.com/VCL3D/VolumetricCapture/raw/master/doc/whitenoisepattern.png) could be glued onto the calibration boxes in order to improve the quality of the acquired depth measurements.
+
 ![Calibration Assembling (Diagonal-View](https://github.com/VCL3D/VolumetricCapture/raw/master/doc/StructureGuideTextureColored.png)
 
 ---
@@ -42,3 +43,5 @@ The formerly placed calibration structure acts as the global coordinate system a
 An outline of the appropriate positioning of sensors is depicted in the following figure.
 
 ![Outline of sensors' poses](https://github.com/VCL3D/VolumetricCapture/raw/master/doc/PosesRealSenseFlipped.png)
+
+Optionally, increasing the laser power at its maximum value during capturing the images for the calibration process displayed better depth measurements and could improve the pose estimations. Significantly, __DO NOT FORGET to revert the laser power value to its default in order to prevent device failure or damage__.
