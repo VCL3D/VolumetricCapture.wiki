@@ -17,7 +17,7 @@ In order to use this option you will have to assemble a set of cables that enabl
 
 * If you cannot assemble your own cables, there is a chance to find and purchase ready-made cables but with not many options regarding length.
 
-* You can find further instructions about assembling the hardware sync cables in [Intel's white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Multiple_Camera_WhitePaper_rev10.pdf). 
+* You can find further instructions about assembling the hardware sync cables in the corresponding [Intel's white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Multiple_Camera_WhitePaper_rev10.pdf). 
 
 ## NUC Setup
 Our application was built and tested under Windows 10 operating system. In order to use the application, some Windows settings have to be set to each [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html) (listed below).<br />
