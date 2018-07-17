@@ -5,7 +5,7 @@ This page describes how to setup the high-end workstation PC, in order to use th
 * **RAM**: 16 GB of RAM (or more)
 * **GPU**: [Nvidia Geforce 960](https://www.geforce.com/hardware/desktop-gpus/geforce-gtx-960) (or better)
 * **HDD**: The Hard Disk Drive's capacity is not really an issue; it depends on the needs of each user. The recommended capacity is at least 1 TB of storage. However, a writing speed of 7200 rpm (or faster) is essential.
-* A **1Gbps **(U/D) LAN Switch is needed, in order to achieve Workstation - Capturer communication.
+* A **1Gbps** (U/D) LAN Switch is needed, in order to achieve Workstation - Capturer communication.
 
 # RabbitMQ Setup
 
