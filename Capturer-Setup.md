@@ -15,7 +15,7 @@ In order to use this option you will have to assemble a set of cables that enabl
 
 * Additionally, you will have to get (Connectors x 9) x [these](http://export.farnell.com/jst-japan-solderless-terminals/ssh-003t-p0-2/crimp-terminal-sh-series/dp/1679142) connector contacts.
 
-* If you cannot assemble your own cables, there is a chance to find a ready-to-go cable but with not many options regarding length.
+* If you cannot assemble your own cables, there is a chance to find and purchase ready-to-go cables but with not many options regarding length.
 
 
 ## NUC Setup
