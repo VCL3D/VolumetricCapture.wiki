@@ -39,4 +39,4 @@ The formerly placed calibration structure acts as the global coordinate system a
 
 An outline of the appropriate positioning of sensors is depicted in the following figure.
 
-![Outline of sensors' poses](https://github.com/VCL3D/VolumetricCapture/raw/master/doc/PosesRealSense.png)
+![Outline of sensors' poses](https://github.com/VCL3D/VolumetricCapture/raw/master/doc/PosesRealSenseFlipped.png)
