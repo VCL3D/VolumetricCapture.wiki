@@ -2,22 +2,6 @@
 For the needs of the capturing system, 4 [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html)
 ,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a  high-end desktop workstation are required, as well as 4 tripods and mounting stations for the devices and a LAN switch.
 
-# Hardware Sync
-Intel RealSense devices offer the option to externally trigger multiple devices (which serve as **Slave** devices) via the signal of another device (that serves as the **Master** device). This done by using the GPIO port placed on top of the device.
-
-![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/gpio.png)
-
-In order to use this option you will have to assemble a set of cables that enable the **Master** device to send trigger signals to the **Slave** devices. Here is the list of materials for a cable that connects **one** master device with **one** slave:
-
-* 2 x [Connector Housing](http://export.farnell.com/jst-japan-solderless-terminals/shr-09v-s-b/connector-housing-9way/dp/1679115).
-
-* If you only want to use the GPIO port for external syncing between the system's devices then you need only two cables. However, if you want to use any features that may become available by Intel (and make use of other pins of the GPIO port) in the future, then you will need 9 cables for each device-to-device connection. We recommend a good shielded 9-core ribbon cable like [this](http://export.farnell.com/3m/3659-9/ribbon-cable-rnd-flat-9way-30/dp/297057?st=3659-9%20RIBBON%20CABLE).
-
-* Additionally, you will have to get 4 (or 18) x [connector contacts](http://export.farnell.com/jst-japan-solderless-terminals/ssh-003t-p0-2/crimp-terminal-sh-series/dp/1679142).
-
-* If you cannot assemble your own cables, there is a chance to find and purchase ready-made cables but with not many options regarding length.
-
-* You can find further instructions about assembling the hardware sync cables in the corresponding [Intel's white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Multiple_Camera_WhitePaper_rev10.pdf). 
 
 ## NUC Setup
 Our application was built and tested under Windows 10 operating system. In order to use the application, some Windows settings have to be set to each [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html) (listed below).<br />
@@ -36,6 +20,23 @@ Our application was built and tested under Windows 10 operating system. In order
 * In order to easily represent a device by a user friendly unique name instead of serial number, adding and naming every device to the repository is highly recommended. A detailed manual is present [here](https://github.com/VCL3D/VolumetricCapture/wiki/Device-Repository). 
 
 * The steps to setup the workstation PC are described in detail [here](https://github.com/VCL3D/VolumetricCapture/wiki/Volumetric-Capture-Setup).
+
+# Hardware Sync
+Intel RealSense devices offer the option to externally trigger multiple devices (which serve as **Slave** devices) via the signal of another device (that serves as the **Master** device). This done by using the GPIO port placed on top of the device.
+
+![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/gpio.png)
+
+In order to use this option you will have to assemble a set of cables that enable the **Master** device to send trigger signals to the **Slave** devices. Here is the list of materials for a cable that connects **one** master device with **one** slave:
+
+* 2 x [Connector Housing](http://export.farnell.com/jst-japan-solderless-terminals/shr-09v-s-b/connector-housing-9way/dp/1679115).
+
+* If you only want to use the GPIO port for external syncing between the system's devices then you need only two cables. However, if you want to use any features that may become available by Intel (and make use of other pins of the GPIO port) in the future, then you will need 9 cables for each device-to-device connection. We recommend a good shielded 9-core ribbon cable like [this](http://export.farnell.com/3m/3659-9/ribbon-cable-rnd-flat-9way-30/dp/297057?st=3659-9%20RIBBON%20CABLE).
+
+* Additionally, you will have to get 4 (or 18) x [connector contacts](http://export.farnell.com/jst-japan-solderless-terminals/ssh-003t-p0-2/crimp-terminal-sh-series/dp/1679142).
+
+* If you cannot assemble your own cables, there is a chance to find and purchase ready-made cables but with not many options regarding length.
+
+* You can find further instructions about assembling the hardware sync cables in the corresponding [Intel's white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Multiple_Camera_WhitePaper_rev10.pdf). 
 
 
 ## Running the application
