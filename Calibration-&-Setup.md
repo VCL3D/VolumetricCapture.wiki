@@ -44,4 +44,4 @@ An outline of the appropriate positioning of sensors is depicted in the followin
 
 ![Outline of sensors' poses](https://github.com/VCL3D/VolumetricCapture/raw/master/doc/PosesRealSenseFlipped.png)
 
-Optionally, increasing the laser power at its maximum value during capturing the images for the calibration process displayed better depth measurements and could improve the pose estimations. Significantly, __DO NOT FORGET to revert the laser power value to its default in order to prevent device failure or damage__.
+Optionally, increasing the laser power at its maximum value during capturing the images for the calibration process displayed better accuracy in depth measurements and could improve the pose estimations. Significantly, __DO NOT FORGET to revert the laser power value to its default in order to prevent device failure or damage__.
