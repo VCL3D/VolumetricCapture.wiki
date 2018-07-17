@@ -2,6 +2,8 @@
 For the needs of the capturing system, 4 [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html)
 ,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a  high-end desktop workstation are required, as well as 4 tripods and mounting stations for the devices and a LAN switch.
 
+# External Sync requirements
+
 ## NUC Setup
 Our application was built and tested under Windows 10 operating system. In order to use the application, some Windows settings have to be set to each [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html) (listed below).<br />
 
