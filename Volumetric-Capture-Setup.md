@@ -39,3 +39,7 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
     * When the new user is created, select the user from the users table in the same page, and click the **Set Permissions** button in the redirected page.
 
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/2018-07-16_14-54-43.gif)
+
+# Volumetric Capture Setup
+To use the **Volumetric Capture** application:
+* Download the latest release of **Volumetric Capture** from the [Releases](https://github.com/VCL3D/VolumetricCapture/releases) section.
