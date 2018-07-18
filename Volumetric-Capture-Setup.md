@@ -43,3 +43,6 @@ The communication between the Workstation PC and the mini-PCs (Intel NUCs) is ac
 # Volumetric Capture Setup
 To use the **Volumetric Capture** application:
 * Download the latest release of **Volumetric Capture** from the [Releases](https://github.com/VCL3D/VolumetricCapture/releases) section.
+* Extract the zipped folder in a directory of your choosing (like: C:/Program Files/).
+* Create a shortcut of **volumetric_capture.exe** on your desktop if you want.
+* Just double click the **volumetric_capture.exe** (or the shortcut if you created one), and you are ready to go.
