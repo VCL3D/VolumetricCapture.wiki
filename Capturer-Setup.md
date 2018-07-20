@@ -1,6 +1,6 @@
 # Architecture
 For the needs of the capturing system, 4 [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html)
-,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a  high-end desktop workstation are required, as well as 4 tripods and mounting stations for the devices and a LAN switch.
+,4 [Intel Realsense D-400 Series](https://software.intel.com/en-us/realsense/d400) and a  high-end desktop workstation are required, as well as 4 tripods(standard digital camera tripods [e.g.](https://www.amazon.com/gp/product/B005KP473Q/ref=s9_acsd_top_hd_bw_b25tO_c_x_1_w?pf_rd_m=ATVPDKIKX0DER&pf_rd_s=merchandised-search-3&pf_rd_r=QRSR7NNHN6PCE8ESTKKP&pf_rd_t=101&pf_rd_p=738d674a-f2fe-58fd-ad11-57582fc76288&pf_rd_i=499310)) and [mounting stations](http://cpc.farnell.com/pro-signal/psg02632b/bracket-pole-mount-vesa75-100/dp/ST02464) for the devices and a LAN switch.
 
 
 ## NUC Setup
