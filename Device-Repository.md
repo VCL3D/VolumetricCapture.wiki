@@ -9,7 +9,7 @@ Executable can be found under [Releases](https://github.com/VCL3D/VolumetricCapt
 Connect **only one** RealSense device to your computer and navigate to folder which contains the executable.
 <br/>In CMD or PowerShell :
 **`cd "path_to_executable_folder"`**<br/><br/>
-
+<p align="center"> <img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/cd_to_directory.gif" width="500" alt="accessibility text"> </p>
 
 After this, launch the executable with desired command and the corresponding arguments.<br/>
 **`.\device_repository.exe command argument`**<br/><br/>
