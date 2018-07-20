@@ -10,9 +10,10 @@ Connect **only one** RealSense device to your computer and navigate to folder wh
 <br/>In CMD or PowerShell :
 **`cd "path_to_executable_folder"`**<br/><br/>
 
+
 After this, launch the executable with desired command and the corresponding arguments.<br/>
 **`.\device_repository.exe command argument`**<br/><br/>
-
+![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/cd_to_directory.png?raw=true "Title")\
 Two options are possible for command argument:
 * **ADD**\
 Adds the connected device to the list under the name given as argument. Execution exemplar below\
