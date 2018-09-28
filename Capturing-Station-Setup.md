@@ -8,7 +8,7 @@ Here you can find instructions regarding Hardware setup, and the assembly of the
 
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/BracketMounts2Tripod.jpg)
 
-* Next connect each Realsense Device with its corresponding NUC, via the USB 3.0 cable, which is provided with the NUCs.
+* Next, connect each Realsense Device with its corresponding NUC, via the USB 3.0 cable, which is provided with the RealSense sensors.
 
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/RealSense2NUC.jpg)
 
