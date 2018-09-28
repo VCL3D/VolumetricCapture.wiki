@@ -1,0 +1,25 @@
+Here you can find instructions regarding Hardware setup, and the assembly of the capturing station.
+
+* First of all, place each Intel Realsense Device to its corresponding tripod (just like a digital camera), by screwing the Device on the tripod's base.
+
+![]( https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/RealSense2Tripod.jpg )
+
+* Intel NUCs include a vesa 75/100 base mount. You should screw the vesa mount on the Bracket Mount. In order to do this you will need 4 nuts of the same diameter as the screws (you can use the screws that come with the NUCs), so you can lock the vesa mount on the Bracket Mount (red). Then mount the Bracket Mount on the tripod's main column with the help of the allen screws that come with the bracket mount. Finally, place the NUC on the vesa mount with the help of the longer screws (included in the NUC package),and then slide the NUC on the screw channels (yellow).
+
+![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/BracketMounts2Tripod.jpg)
+
+* Next connect each Realsense Device with its corresponding NUC, via the USB 3.0 cable, which is provided with the NUCs.
+
+![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/RealSense2NUC.jpg)
+
+* Then, connect each NUC to the Network Switch, with network (CAT5e) cables.
+
+![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/NUC2Switch.jpg)
+
+* Repeat the steps above for any additional Realsense device.
+
+* Finally, connect the Network Switch and the Workstation - PC with another network cable.
+
+![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/Switch2Work.jpg)
+
+The Capturing Station's setup is complete.
