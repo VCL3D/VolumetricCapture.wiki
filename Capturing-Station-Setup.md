@@ -1,5 +1,28 @@
 Here you can find instructions regarding Hardware setup, and the assembly of the capturing station.
 
+Parts List
+===========
+
+To assemble the Capturing Station you will need:
+* 4 x Intel [Realsense D145 sensors](https://click.intel.com/intelr-realsensetm-depth-camera-d415.html).
+* 4 x Intel NUC7i5BNH min PCs:
+    * with a Solid State Drive (SSD).
+    * 8GB RAM (or more).
+    * Windows 10 Pro.
+* 4 x Standard Camera Complete Tripod Units with max height of at least 1.6m.
+* 1 x non-blocking Network Switch with at least 1/1GBps bandwidth.
+* 1 x Workstation PC:
+    * CPU: Intel i7 7700 (or better).
+    * RAM: 16GB (or more).
+    * GRPU: NVIDIA Geforce 1070 (ore better).
+    * Windows 10 Pro
+    * Software Dependencies:
+        * [RabbitMQ broker](https://www.rabbitmq.com/)
+        * [Erlang Programming Language](https://www.erlang.org/)
+        * [NVIDIA CUDA Toolkit 8.0](https://developer.nvidia.com/cuda-80-ga2-download-archive)
+
+Capturing Station Assembly
+===========================
 * First of all, place each Intel Realsense Device to its corresponding tripod (just like a digital camera), by screwing the Device on the tripod's base.
 
 ![]( https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/RealSense2Tripod.jpg )
