@@ -10,6 +10,7 @@ To assemble the Capturing Station you will need:
     * 8GB RAM (or more).
     * Windows 10 Pro.
 * 4 x Standard Camera Complete Tripod Units with max height of at least 1.6m.
+* 4 x vesa 75/100 bracket mounts, [e.g.](https://cpc.farnell.com/pro-signal/psg02632b/bracket-pole-mount-vesa75-100/dp/ST02464)
 * 1 x non-blocking Network Switch with at least 1/1GBps bandwidth.
 * 1 x Workstation PC:
     * CPU: Intel i7 7700 (or better).
