@@ -15,7 +15,7 @@ To assemble the Capturing Station you will need:
 * 1 x Workstation PC:
     * CPU: Intel i7 7700 (or better).
     * RAM: 16GB (or more).
-    * GRPU: NVIDIA Geforce 1070 (ore better).
+    * GPU: NVIDIA Geforce 1070 (or better).
     * Windows 10 Pro
     * Software Dependencies:
         * [RabbitMQ broker](https://www.rabbitmq.com/)
