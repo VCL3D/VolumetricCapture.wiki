@@ -162,3 +162,9 @@ Then from the top toolbar you must select "Calibration"->"Capture" in order to c
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_calib_calib.png" alt="accessibility text"></p>
 
 Once the calibration is finished, you should be able to see the point-cloud of the calibration structure.
+
+## Hardware & Software Synchronization
+
+As mentioned above, you can use the Hardware synchronization feature if you have assembled the synchronization cables, by choosing the **Master** device from the drop-down menu of the **Connection Manager** Widget.
+
+If you don't have the required synchronization cables, you can use the PTP-Sync Software synchronization method from the Toolbar by Selecting "Synchronization"->"PTP". Then a pop-up will appear displaying the synchronization results, when the synchronization procedure finishes.
