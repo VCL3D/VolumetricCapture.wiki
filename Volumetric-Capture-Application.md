@@ -71,6 +71,94 @@ If you have a slow connection, or if the Network Switch is not unmanaged you can
 
 From the drop-down menu next to the "Connect All" Button, you can select which device will be the **Master** device in a Hardware sync scenario. _In order to use the [hardware sync](https://github.com/VCL3D/VolumetricCapture/wiki/Capturer-Setup) feature, you need to have the HW sync cable assembled, and all of the devices connected via the GPIO port which is on the top of the device_.
 
-Finally, when all of the devices are connected, each device viewport should appear on screen.
+Finally, when all of the devices are connected, each device viewport as well as the parameters of all the other widgets should appear on screen.
 
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_connected.png" alt="accessibility text"></p>
+
+### 3. Connected Devices Widget
+The **Connected Devices** Widget, presents the bandwidth used from each connected device. In addition, you can change the corresponding device color, by clicking on each device's color picker.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_cenn_dev_color_pickerpng.png" alt="accessibility text"></p>
+
+### 4. Device Parameters Widget
+Experienced users have the ability to modify the parameters of the connected devices, by using the **Device Parameters** Widget. You can modify a specific parameter for all the devices at once, or for each device separately.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_dev_param.png" alt="accessibility text"></p>
+
+The parameters you can modify are:
+* Color Exposure
+* Color Gain
+* Color Brightness
+* Color Sharpness
+* Color Hue
+* Color Saturation
+* Maximum Distance (Depth Sensor)
+* Depth Exposure
+* Depth Gain
+* Laser Power
+* set/unset Color Auto Exposure
+* set/unset Depth Auto Exposure
+
+When modifying device parameters via the main **Device Parameter** Widget, then by default the modification will be applied to all of the connected devices. In order to modify parameters of a specific device, you have to first click on the device (colored buttons at the top of the Device Parameters Widget) 
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_sep_dev_param.png" alt="accessibility text"></p>
+
+### 5. Workflow Parameters Widget
+
+More experienced users have also the ability to modify workflow parameters, via the **Workflow Parameters** Widget. From **Workflow Parameters** Widget you can change parameters regarding color, and depth compression, as well as temporal and spatial filter parameters for the depth stream.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_work_params.png" alt="accessibility text"></p>
+
+The parameters you can modify via this widget are the following:
+* **Jpeg Compression**: 
+    * Quality: Modifies the quality of the color stream compression (higher value means higher quality)
+* **Entropy Compression** (Depth stream compression parameters):
+    * **Method**: You can choose one of the following entropy compression methods:
+        * Blosc
+        * Lz4
+        * Lz4HC
+        * Snappy
+        * Zlib
+        * Zstd
+    * **Level**: The level of compression (higher value means better compression)
+    * **Shuffle**: **Byte** or **Bit**
+* **Spatial Filter** (Depth Stream Spatial Filter):
+    * **Iterations**: Number of iterations
+    * **Weight**:
+    * **Step**:
+    * **Hole Filling**:
+* **Temporal Filter** (Depth Stream Temporal Filter):
+    * **Weight**:
+    * **Step**:
+    * **Persistency**:
+
+### 6. Viewport Control Widget
+
+From the **Viewport Control** Widget can modify the main Viewport's parameters, like hide/show the Bounding Box, hide/show the Plane, switch from color per view to colored point cloud etc.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_view_control.png" alt="accessibility text"></p>
+
+### 7. Record Widget
+
+From the **Record Widget** you can record sequences and take snapshot of all the connected devices.
+You can select a name for the sequence or the snapshot you are going to capture, by typing the name that you desire in the text-field of each operation (_Record_ or _Snapshot_) and by hitting _Enter_.
+
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_record.png" alt="accessibility text"></p>
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_record_names.png" alt="accessibility text"></p>
+
+Then you can hit the "Start" Button to start recording a sequence, or the "Snapshot" Button to save a snapshot. The captured sequences and snapshots are saved in the **Data** folder, in the directory in which the **Volumetric Capture** application is installed.
+
+## System Calibration
+We provide an easy calibration method analyzed [here](https://github.com/VCL3D/VolumetricCapture/wiki/Calibration-&-Setup).
+In order to calibrate the system you have to assemble the calibration structure and put it in the middle of the capturing space. 
+Then from the top toolbar you must select "Calibration"->"Capture" in order to capture snapshots of the depth stream. When snapshot capturing is finished, you must select "Calibration"->"Calibrate". The you should wait until the Calibration is finished and hit the "Load Latest" Button on the down-left side of the calibration pop-up.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_calib_cap.png" alt="accessibility text"></p>
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_calib_cap_fin.png" alt="accessibility text"></p>
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_calib_calib.png" alt="accessibility text"></p>
+
+Once the calibration is finished, you should be able to see the point-cloud of the calibration structure.
