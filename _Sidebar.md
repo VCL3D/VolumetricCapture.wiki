@@ -8,3 +8,4 @@
 * [Calibration & Setup](https://github.com/VCL3D/VolumetricCapture/wiki/Calibration-&-Setup)
 * [Volumetric Capture Application](https://github.com/VCL3D/VolumetricCapture/wiki/Volumetric-Capture-Application)
 * [Troubleshooting](https://github.com/VCL3D/VolumetricCapture/wiki/Troubleshooting)
+* [Synchronization Cables](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Cables)
