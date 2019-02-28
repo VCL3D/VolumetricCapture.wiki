@@ -11,8 +11,11 @@ Parts List
 Instructions
 =============
 Firstly the pins that need to be connected are pins 1, 5, and 9. 
+
 Pin #1 is the ground pin.
+
 Pin #5 is the synchronization signal pin
+
 Pin #9 is the General Purpose Input/Output (GPIO) pin
 
 * The schematic for the RC-filters is described in Intel's [white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Intel_RealSense_Multi-camera_Webinar.pdf). 
