@@ -20,5 +20,7 @@ Pin #9 is the General Purpose Input/Output (GPIO) pin
 
 * The schematic for the RC-filters is described in Intel's [white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Intel_RealSense_Multi-camera_Webinar.pdf). 
 
+Assembly Video (on Youtube)
+===========================
 [Assembly Video](https://youtu.be/E3PzERRZgHU)
 
