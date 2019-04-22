@@ -22,4 +22,3 @@ Pin #9 is the General Purpose Input/Output (GPIO) pin
 
 [Assembly Video](https://youtu.be/E3PzERRZgHU)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/E3PzERRZgHU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
