@@ -20,6 +20,12 @@ Pin #9 is the General Purpose Input/Output (GPIO) pin
 
 * The schematic for the RC-filters is described in Intel's [white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Intel_RealSense_Multi-camera_Webinar.pdf). 
 
+*In order to avoid ESD events (electro-static events)* a simple passive low-pass RC filter is needed.
+
+A simple breadboard illustration is presented bellow:
+
+![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/bread.png)
+
 Assembly Video (on Youtube)
 ===========================
 [Assembly Video](https://youtu.be/E3PzERRZgHU)
