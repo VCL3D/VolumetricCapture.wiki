@@ -26,6 +26,10 @@ A simple breadboard illustration is presented bellow:
 
 ![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/bread.png)
 
+Cable length between each sensor should be about 5m long.
+
+![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/cables2.png)
+
 Assembly Video (on Youtube)
 ===========================
 [Assembly Video](https://youtu.be/E3PzERRZgHU)
