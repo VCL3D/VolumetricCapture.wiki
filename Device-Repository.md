@@ -6,7 +6,7 @@ Executable can be found under [Releases](https://github.com/VCL3D/VolumetricCapt
 
 
 ## Running
-Connect **only one** RealSense device to your computer and navigate to folder which contains the executable.
+Connect **only one** RealSense device to a capturing PC (e.g. NUC). Then from your Workstation PC (that is connected to all capturing stations via LAN) navigate to the folder that contains the `device_repository.exe` executable.
 <br/>In CMD or PowerShell :
 **`cd "path_to_executable_folder"`**<br/><br/>
 <p align="center"> <img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/cd_to_directory.gif" width="500" alt="accessibility text"> </p>
