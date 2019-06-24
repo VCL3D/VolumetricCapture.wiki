@@ -153,7 +153,7 @@ Then you can hit the "Start" Button to start recording a sequence, or the "Snaps
 ## System Calibration
 We provide an easy calibration method analyzed [here](https://github.com/VCL3D/VolumetricCapture/wiki/Calibration-&-Setup).
 In order to calibrate the system you have to assemble the calibration structure and put it in the middle of the capturing space. 
-Then from the top toolbar you must select "Calibration"->"Capture" in order to capture snapshots of the depth stream. When snapshot capturing is finished, you must select "Calibration"->"Calibrate". The you should wait until the Calibration is finished and hit the "Load Latest" Button on the down-left side of the calibration pop-up.
+Open "Calibration"->"Configure" to visualize the calibration parameters (set **iterations** to maximum for optimal calibration). Then from the top toolbar you must select "Calibration"->"Capture" in order to capture snapshots of the depth stream. When snapshot capturing is finished, you must select "Calibration"->"Calibrate". The you should wait until the Calibration is finished and hit the "Load Latest" Button on the down-left side of the calibration pop-up.
 
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_calib_cap.png" alt="accessibility text"></p>
 
