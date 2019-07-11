@@ -4,7 +4,7 @@ Parts List
 ===========
 
 To assemble the Capturing Station you will need:
-* 4 x Intel [Realsense D145 sensors](https://click.intel.com/intelr-realsensetm-depth-camera-d415.html).
+* 4 x Intel [Realsense D415 sensors](https://click.intel.com/intelr-realsensetm-depth-camera-d415.html).
 * 4 x Intel NUC7i5BNH min PCs:
     * with a Solid State Drive (SSD).
     * 8GB RAM (or more).
