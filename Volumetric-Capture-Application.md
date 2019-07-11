@@ -168,13 +168,3 @@ Once the calibration is finished, you should be able to see the point-cloud of t
 As mentioned above, you can use the Hardware synchronization feature if you have assembled the synchronization cables, by choosing the **Master** device from the drop-down menu of the **Connection Manager** Widget.
 
 If you don't have the required synchronization cables, you can use the PTP-Sync Software synchronization method from the Toolbar by Selecting "Synchronization"->"PTP". Then a pop-up will appear displaying the synchronization results, when the synchronization procedure finishes.
-
-# Troubleshooting FAQ
-
-1. _A device (which is connected on a mini-PC) does not appear on the **Connection Manager** Widget_.
-
-Hit the "Refresh All" Button. This will re-initialize the Remote Eye application on each mini-PC. If the problem persists, make sure that device is connected on a mini-PC, or unplug the device from the USB port of the mini-PC and connect it to another one.
-
-2. _A device appears on the **Connection Manager** Widget but does not connect (Stream does not appear on its corresponding viewport)_
-
-Select the problematic device on the **Connection Manager** (the devices that are connected correctly must not be selected) and Hit the "Refresh" Button. Then hit the "Connect" Button. If the problem persists try to unplug/plug to different USB port the problematic device. If the problem still persists, there is a chance that your Network Switch cannot handle the bandwidth.
