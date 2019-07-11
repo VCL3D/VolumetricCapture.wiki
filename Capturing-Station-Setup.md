@@ -47,4 +47,4 @@ Capturing Station Assembly
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/Switch2Work.jpg)
 
 The Capturing Station's setup is complete.
-(**Note**: __The parts for assembling the Hardware Syncing Cables are [here](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Cables). However, due to HW complications, we will update that section accordingly.__)
+(**Note**: __The parts for assembling the Hardware Syncing Cables are [here](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Cables).__)
