@@ -1,4 +1,5 @@
-This page describes how to install the Remote-Eye Windows Service on [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html) PCs.
+This page describes how to install the Remote-Eye Windows Service on [Intel NUC](https://www.intel.com/content/www/us/en/products/boards-kits/nuc.html) PCs. This service is responsible for triggering
+the remote_eye application and streaming to a RabbitMQ server. **No explicit configuration for a specific server is needed as the main application implicitly resolves that.** 
 
 * When you have downloaded the [remote_eye_x64.zip](https://github.com/VCL3D/VolumetricCapture/releases), extract its contents using you favorite unpacking software.
 * Create the directory: **C:\Capturer**.
