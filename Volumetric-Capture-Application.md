@@ -167,4 +167,6 @@ Once the calibration is finished, you should be able to see the point-cloud of t
 
 As mentioned above, you can use the Hardware synchronization feature if you have assembled the synchronization cables, by choosing the **Master** device from the drop-down menu of the **Connection Manager** Widget.
 
-If you don't have the required synchronization cables, you can use the PTP-Sync Software synchronization method from the Toolbar by Selecting "Synchronization"->"PTP". Then a pop-up will appear displaying the synchronization results, when the synchronization procedure finishes.
+While multi-device hardware synchronization is useful for acquiring synchronized frames on the device side (i.e. every device will acquire a frame at the peak of the master's device signal), the mini-PCs that control each device may not be in sync with the main-PC. 
+
+For this reason and in order to capture synchronized RGB-D sequences, software clock synchronization is useful for computing the offsets between the clocks of the mini-PCs and the main-PC.
