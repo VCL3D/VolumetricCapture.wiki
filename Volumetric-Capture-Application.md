@@ -167,14 +167,14 @@ Once the calibration is finished, you should be able to see the point-cloud of t
 
 As mentioned above, you can use the Hardware synchronization feature if you have assembled the synchronization cables, by choosing the **Master** device from the drop-down menu of the **Connection Manager** Widget.
 
-While multi-device hardware synchronization is useful for acquiring synchronized frames on the device side (i.e. every device will acquire a frame at the peak of the master's device signal), the mini-PCs that control each device may not be in sync with the main-PC. 
+While multi-device hardware synchronization is useful for acquiring synchronized frames on the device side (i.e. every device will acquire a frame at the peak of the master device's signal), the mini-PCs that control each device may not be in sync with the main-PC. 
 
-For this reason and in order to capture synchronized RGB-D sequences, software clock synchronization is useful for computing the offsets between the clocks of the mini-PCs and the main-PC.
+For this reason and in order to capture synchronized RGB-D sequences, software clock synchronization is useful for computing the offsets between the clocks of the mini-PCs and the main-PC, and synchronize the captured RGB-D sequences.
 
 The Volumetric Capture software provides three PTP-style software synchronization modes, **pyPTP**, **nPTP** and **PTPd**.
 
 * **pyPTP** is an external python compiled executable for calculating the clock offset of every mini-PC to the main-PC.
 * **nPTP** is a native implementation of the same functionality as pyPTP.
-* **PTPd** is a native implementation that runs periodically while the main program runs, updating each mini-PC's offset automatically at each period.
+* **PTPd** is a native implementation that is triggered periodically while the main program runs, updating each mini-PC's offset automatically at each period.
 
 Synchronization is enabled by the **Synchronization** Toolbar menu.
