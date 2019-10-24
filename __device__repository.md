@@ -40,7 +40,7 @@ In order to add a device to the repository, one just need to connect <b>one</b> 
 
 <p align="center"><i>
 Note: If "device_repository.json" does not exist in the path specified (defaulted to the local directory),
-it with create one <br> in the local directory. If device_name already exists, the error with be logged to the console.
+it with create one in the local directory. If device_name already exists, the error with be logged to the console.
 </i></p>
 
 * **Renaming** a device in the repository.
