@@ -201,6 +201,11 @@ You can select which PTP configurations to modify by selecting the corresponding
 
 ### Running PTP synchronization
 #### pyPTP
+When pyPTP is running (by clicking the corresponding option on the Synchronization menu) a popup will appear on which the synchronization results will be displayed when the synchronization process finishes. You should click the "**Load Latest**" button in order to load the calculated synchronization results.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/pyPTP_syncing.png" alt="accessibility text"></p>
+
 #### nPTP
+
 #### PTPd
 
