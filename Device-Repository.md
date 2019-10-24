@@ -1,32 +1,61 @@
-# Device Repository
+# Device Repository Tool
+An easy way to keep RGBD devices' data unified.
 
-This project provides an easy-to-use tool to keep track of device information in a multicamera capturing system such as,
-device name, serial number, firmware and more. So far this tool works only for RealSense D-400 Series devices.
-Executable can be found under [Releases](https://github.com/VCL3D/VolumetricCapture/releases) in this repository, in the **volumetric_capture_beta_win64.zip** zipped folder, which has to be downloaded and extracted.
+***
 
+### *What does Device Repository Tool do?*
+Device Repository Tool was designed in order to collect and unify RGBD devices data in an easy matter into one human-readable [JSON](https://www.json.org/) file called **device_repository.json** . For every device that was added using Device Repository Tool, an entry is being created containing data such as, [camera intrinsic matrix](http://ksimek.github.io/2013/08/13/intrinsic/) (for color and depth sensors), color-depth sensors relative pose (usually called extrinsic camera matrix), name (specified by user at the time of insertion) and more. 
 
-## Running
-Connect **only one** RealSense device to a capturing PC (e.g. NUC). Then from your Workstation PC (that is connected to all capturing stations via LAN) navigate to the folder that contains the "device_repository.exe" executable.
-<br/>In CMD or PowerShell :
-**`cd "path_to_executable_folder"`**<br/><br/>
-<p align="center"> <img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/cd_to_directory.gif" width="500" alt="accessibility text"> </p>
+***
 
-After this, launch the executable with desired command and the corresponding arguments.<br/>
-**`.\device_repository.exe command argument`**<br/><br/>
-![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/cd_to_directory.png?raw=true "Title")\
-Two options are possible for command argument:
-* **ADD**\
-Adds the connected device to the list under the name given as argument. Execution exemplar below\
-**`.\device_repository.exe add device_name`**\
-If there is a device with the same name or the same serial number in the repository, an error message will appear like below.\
-![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/Add.png?raw=true "Title")\
-Otherwise, a confirmation message will appear and the device should appear in the device list. After first run, the **device_repository.json** file will be created and will be appended every time a new addition appears.
+### *Why is Device Repository Tool useful?*
+Having a handful of RGBD devices makes their management troublesome. Usually RGBD sensors provide some camera info through their API (intrinsic and extrinsic matrices), making the presence of the device necessary in order to access these data. When working offline with pre-captured files, this information may be required for some tasks(such as creating a [pointcloud](https://en.wikipedia.org/wiki/Point_cloud) from a [depth map](https://en.wikipedia.org/wiki/Depth_map), process that requires the camera intrinsic matrix) finding and connecting the corresponding devices is at least troublesome. To deal with problems like above, Device Repository Tool creates a file containing all devices a user want which can be used at every other application wanted.
 
+***
 
+## Usage
+Device Repository Tool is a single executable, which is executed from Windows command line in a very simple manner. Supported functionalities are:
+```
+Device repository creator.
+Usage: device_repository.exe [OPTIONS]
 
-* **UPDATE**\
-Updates the name of a device in the list (argument 1) to the given new name (argument 2)\
-**`.\device_repository.exe update old_device_name new_device_name`**<br/>
-If there is no **old_device_name** in the list, or **new_device_name** already exists, an error message appears.\
-![](https://github.com/VCL3D/VolumetricCapture/blob/master/doc/Update.png?raw=true "Title")<br/>
-In any other case, the device list is updated and shown.
+Options:
+  -h,--help                   Print this help message and exit
+  -a,--add TEXT Excludes: -r,--rename
+                              Add a device into the device repository.
+  -r,--rename TEXT ... Excludes: -d,--delete
+                              Rename a device.
+  -d,--delete TEXT Excludes: -l,--list
+                              Deletes a device from the repository
+  -l,--list                   List all devices in device repository.
+  -p,--path TEXT=.            Directory where to store "device_repository.json" file.
+```
+***
+
+* **Adding** a device to the repository.
+In order to add a device to the repository, one just need to connect <b>one</b> device (otherwise an error will be logged) to the computer and run the command
+
+     `device_repository.exe --add device_name`
+<p align="center"> <img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/__add_device.gif" width="900" alt="accessibility text"> </p>
+
+<p align="center"><i>
+Note: If "device_repository.json" does not exist in the path specified (defaulted to the local directory),
+it with create one in the local directory. If device_name already exists, the error with be logged to the console.
+</i></p>
+
+* **Renaming** a device in the repository.
+In order to change the name of the device simply execute 
+
+     `device_repository.exe --rename old_name new_name`
+<p align="center"> <img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/__rename_device.gif" width="900" alt="accessibility text"> </p>
+
+* **Deleting** a device from the repository.
+To delete a device from the device repository, execute <br>
+     `device_repository.exe --delete device_name`
+<p align="center"> <img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/__delete_device.gif" width="900" alt="accessibility text"> </p>
+
+* **Listing** all devices in the repository.
+In order to peek into the file from the console to determine which devices are already added, execute <br>
+     `device_repository.exe --list`
+<p align="center"> <img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/__list_devices.gif" width="900" alt="accessibility text"> </p>
+
