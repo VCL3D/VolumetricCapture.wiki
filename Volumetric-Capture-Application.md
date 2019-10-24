@@ -205,7 +205,23 @@ When pyPTP is running (by clicking the corresponding option on the Synchronizati
 
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/pyPTP_syncing.png" alt="accessibility text"></p>
 
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/pyPTP_load_latest.png" alt="accessibility text"></p>
+
 #### nPTP
+
+When nPTP is running (by clicking the corresponding option on the Synchronization menu) a popup will appear that will inform the user when the process is finished. Again, you should click the "**Load Latest**" button to load the calculated synchronization offsets.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/nptp_synchronization.png" alt="accessibility text"></p>
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/nptp_completed.png" alt="accessibility text"></p>
 
 #### PTPd
 
+When the **PTPd** option is selected from the **Synchronization** menu, a pop-up will appear prompting the user to start the synchronization process.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/ptpd_synchronization.png" alt="accessibility text"></p>
+
+Once the user clicks the "**Start**" button the synchronization will start and the calculated clock offsets will be loaded automatically. The calculation of the synchronization offsets will be triggered every 2 seconds by default (a parameter that can be modified from the **Synchronization Configuration** widget). In order to stop the process, the user must select **PTPd** from the **Synchronization** menu, and click the "**Stop**" button.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/ptpd_stop.png" alt="accessibility text"></p>
+ 
