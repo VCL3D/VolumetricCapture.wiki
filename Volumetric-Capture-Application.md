@@ -178,3 +178,29 @@ The Volumetric Capture software provides three PTP-style software synchronizatio
 * **PTPd** is a native implementation that is triggered periodically while the main program runs, updating each mini-PC's offset automatically at each period.
 
 Synchronization is enabled by the **Synchronization** Toolbar menu.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/toolbar_sync.png" alt="accessibility text"></p>
+
+The options are the following:
+* pyPTP: Runs pyPTP synchronization
+* nPTP: Runs native PTP synchronization
+* PTPd: Runs continuous nPTP synchronization
+* Load Latest: Loads the latest synchronization results
+* Configure PTP: Enables PTP parameter configuration
+
+### PTP Configuration
+Our PTP synchronization methods compute the average offset of the distributed mini-PC clocks with the main-PC. Through the configuration window you can modify the aggregation window size for nPTP and PTPd, the triggering period for PTPd, while pyPTP is not configurable. You can select which synchronization method you want to configure from the drop-down menu on the PTP configuration window.
+
+You can select which PTP configurations to modify by selecting the corresponding PTP method from the drop-down menu on the PTP-Synchronization Configuration widget.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/ptp_settings.png" alt="accessibility text"></p>
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/nptp_settings.png" alt="accessibility text"></p>
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/ptpd_settings.png" alt="accessibility text"></p>
+
+### Running PTP synchronization
+#### pyPTP
+#### nPTP
+#### PTPd
+
