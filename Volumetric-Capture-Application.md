@@ -221,7 +221,10 @@ When the **PTPd** option is selected from the **Synchronization** menu, a pop-up
 
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/ptpd_synchronization.png" alt="accessibility text"></p>
 
-Once the user clicks the "**Start**" button the synchronization will start and the calculated clock offsets will be loaded automatically. The calculation of the synchronization offsets will be triggered every 2 seconds by default (a parameter that can be modified from the **Synchronization Configuration** widget). In order to stop the process, the user must select **PTPd** from the **Synchronization** menu, and click the "**Stop**" button.
+Once the user clicks the "**Start**" button the synchronization will start and the calculated clock offsets will be loaded automatically. The calculation of the synchronization offsets will be triggered every 2 seconds by default (a parameter that can be modified from the **PTP-Synchronization Configuration** widget). In order to stop the process, the user must select **PTPd** from the **Synchronization** menu, and click the "**Stop**" button.
 
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/ptpd_stop.png" alt="accessibility text"></p>
  
+Finally, the user can check if synchronization offsets are loaded for every device from the **Connected Devices** widget where a clock icon will be displayed under every device name if the synchronization offsets are loaded.
+
+<p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/sync_connection.png" alt="accessibility text"></p>
