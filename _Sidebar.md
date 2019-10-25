@@ -9,5 +9,5 @@
 * [Volumetric Capture Application](https://github.com/VCL3D/VolumetricCapture/wiki/Volumetric-Capture-Application)
 * [Troubleshooting](https://github.com/VCL3D/VolumetricCapture/wiki/Troubleshooting)
 * [Synchronization Cables](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Cables)
-* [Multi-View Player](https://github.com/VCL3D/VolumetricCapture/wiki/Multi-View-Player)
+* [Multi View Player](https://github.com/VCL3D/VolumetricCapture/wiki/Multi-View-Player)
 * [Synchronization Validation Tool](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Validation-Tool)
