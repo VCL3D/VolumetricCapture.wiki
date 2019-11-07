@@ -49,3 +49,6 @@ To use the **Volumetric Capture** application:
 * Extract the zipped folder in a directory of your choosing (e.g. C:/). Avoid using paths that include "spaces".
 * Create a shortcut of **volumetric_capture.exe** on your desktop if you want.
 * Just double click the **volumetric_capture.exe** (or the shortcut if you created one), and you are ready to go.
+
+## nPTP and PTPd Synchronization
+In order to synchronize the devices with the nPTP and PTPd methods you should also allow UDP connections on port *320* (both incoming and outgoing) on the workstation's firewall as well as on the mini-PCs
