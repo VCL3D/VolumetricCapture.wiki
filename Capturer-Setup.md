@@ -40,4 +40,4 @@ In order to use this option you will have to assemble a set of cables that enabl
 
 
 ## Running the application
-Once all of the above steps are completed, you can launch the application which is under **volumetric_capture_beta_win64** folder at [Releases](https://github.com/VCL3D/VolumetricCapture/releases) by double clicking **volumetric_capture.exe**.
+Once all of the above steps are completed, you can launch the application which is under **volumetric_capture** folder at [Releases](https://github.com/VCL3D/VolumetricCapture/releases) by double clicking **volumetric_capture.exe**.
