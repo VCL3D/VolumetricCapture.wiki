@@ -22,6 +22,10 @@ Our application was built and tested under Windows 10 operating system. In order
 * The steps to setup the workstation PC are described in detail [here](https://github.com/VCL3D/VolumetricCapture/wiki/Volumetric-Capture-Setup).
 
 # Hardware Sync
+We take into serious account the fidelity of our multi-view data during the capturing phase. The simultaneous triggering of all acquizition processes between different cameras is realized with external hardware synchronization cables. In case you need more detailed description regarding the hardware synchronization cables visit our 
+[Synchronization Cables Section](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Cables).
+
+## Intel RealSense D415 Setup
 Intel RealSense devices offer the option to externally trigger multiple devices (which serve as **Slave** devices) via the signal of another device (that serves as the **Master** device). This done by using the GPIO port placed on top of the device.
 
 ![](https://raw.githubusercontent.com/VCL3D/VolumetricCapture/master/doc/gpio.png)
@@ -38,6 +42,8 @@ In order to use this option you will have to assemble a set of cables that enabl
 
 * You can find further instructions about assembling the hardware sync cables in the corresponding [Intel's white paper](https://realsense.intel.com/wp-content/uploads/sites/63/Multiple_Camera_WhitePaper_rev10.pdf). 
 
+## Kinect for Azure Setup 
+The hardware synchronization of the Kinect for Azure devices is much easier as the required synchronization cables are standard 3.5-mm audio cables. [Microsoft Docs](https://docs.microsoft.com/en-us/azure/kinect-dk/multi-camera-sync) provide a detailed description of the cables and the hardware cables configuration between multiple devices.
 
 ## Running the application
 Once all of the above steps are completed, you can launch the application which is under **volumetric_capture** folder at [Releases](https://github.com/VCL3D/VolumetricCapture/releases) by double clicking **volumetric_capture.exe**.
