@@ -33,7 +33,7 @@
 * [Calibration & Setup]()
 * [Volumetric Capture Application]()
 * [Troubleshooting]()
-* [Synchronization Cables]()
+* [Synchronization Cables](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Synchronization-Cables)
 * [Multi View Player]()
 * [Synchronization Validation Tool]()
 </details>
