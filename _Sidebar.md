@@ -1,9 +1,9 @@
-# **Volumetric Capture Wiki**
+### **Volumetric Capture Wiki**
 
 <details>
   <summary>Release 3.0</summary>
 
-  ## IntelRealsense D415 Release
+  ### IntelRealsense D415 Release
 
 * [Home](https://github.com/VCL3D/VolumetricCapture/wiki)
 * [Capturing Station Setup](https://github.com/VCL3D/VolumetricCapture/wiki/Capturing-Station-Setup)
@@ -22,7 +22,7 @@
 <details>
   <summary>Release 4.0</summary>
 
-  ## Kinect Azure Release
+  ### Kinect Azure Release
 
 * [Home](https://github.com/VCL3D/VolumetricCapture/wiki)
 * [Capturing Station Setup]()
