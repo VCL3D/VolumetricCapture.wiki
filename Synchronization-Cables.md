@@ -1,17 +1,3 @@
-# Kinect Azure Hardware Synchronization Cables
-### Parts List
- * N x 3.5-mm audio cable for N - 1 Kinect Azure Sensors.
- * Headphone Splitter (Optionally, if star configuration is used)
-
-### Instructions
-The cables should be less than 10 meters long and can be stereo or mono.
-You can choose one of the following configuration for you multi-view setup.
-
-<img alt="Daisy-chain" align="center" src="https://docs.microsoft.com/en-us/azure/kinect-dk/media/multicam-sync-daisychain.png" width="45%"/>
-<img alt="Star" align="center" src="https://docs.microsoft.com/en-us/azure/kinect-dk/media/multicam-sync-star.png" width="45%" />
-
-For more information regarding the Kinect Azure Hardware Synchronization Cables consider visiting [Microsoft Docs Site](https://docs.microsoft.com/en-us/azure/kinect-dk/multi-camera-sync). The images for the aforementioned configurations were taken by the same link.
-
 # IntelRealSense D415 Hardware Synchronization Cables
 Here you can find information about the parts needed to assemble the synchronization cables for the Intel RealSense sensors, and instructions on how to assemble them.
 
