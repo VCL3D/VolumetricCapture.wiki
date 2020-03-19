@@ -24,7 +24,7 @@
 
   ### Kinect Azure Release
 
-* [Home](https://github.com/VCL3D/VolumetricCapture/wiki)
+* [Home](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Home)
 * [Capturing Station Setup]()
 * [Capturer Setup]()
 * [Device Repository Tool](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Device-Repository-tool)
