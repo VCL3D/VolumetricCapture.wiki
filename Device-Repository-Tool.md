@@ -29,7 +29,6 @@ Options:
                               Deletes a device from the repository
   -l,--list                   List all devices in device repository.
   -p,--path TEXT=.            Directory where to store "device_repository.json" file.
-  -c,--cam_type UINT          0 for Kinect Azure, 1 for IntelRealsense D415
 ```
 ***
 
