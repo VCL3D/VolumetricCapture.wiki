@@ -1,4 +1,10 @@
-### **Volumetric Capture Wiki**
+# **Volumetric Capture Wiki**
+
+<details>
+  <summary>Release 3.0</summary>
+
+  ## IntelRealsense D415 Release
+
 * [Home](https://github.com/VCL3D/VolumetricCapture/wiki)
 * [Capturing Station Setup](https://github.com/VCL3D/VolumetricCapture/wiki/Capturing-Station-Setup)
 * [Capturer Setup](https://github.com/VCL3D/VolumetricCapture/wiki/Capturer-Setup)
@@ -11,3 +17,24 @@
 * [Synchronization Cables](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Cables)
 * [Multi View Player](https://github.com/VCL3D/VolumetricCapture/wiki/Multi-View-Player)
 * [Synchronization Validation Tool](https://github.com/VCL3D/VolumetricCapture/wiki/Synchronization-Validation-Tool)
+</details>
+
+<details>
+  <summary>Release 4.0</summary>
+
+  ## Kinect Azure Release
+
+* [Home](https://github.com/VCL3D/VolumetricCapture/wiki)
+* [Capturing Station Setup]()
+* [Capturer Setup]()
+* [Device Repository Tool]()
+* [Remote Eye & Remote Eye Windows Service]()
+* [Volumetric Capture Setup]()
+* [Calibration & Setup]()
+* [Volumetric Capture Application]()
+* [Troubleshooting]()
+* [Synchronization Cables]()
+* [Multi View Player]()
+* [Synchronization Validation Tool]()
+</details>
+
