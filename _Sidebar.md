@@ -25,14 +25,14 @@
   ### Kinect Azure Release
 
 * [Home](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Home)
-* [Capturing Station Setup]()
-* [Capturer Setup]()
+* ~Capturing Station Setup~
+* ~Capturer Setup~
 * [Device Repository Tool](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Device-Repository-tool)
-* [Remote Eye & Remote Eye Windows Service]()
-* [Volumetric Capture Setup]()
-* [Calibration & Setup]()
-* [Volumetric Capture Application]()
-* [Troubleshooting]()
+* ~Remote Eye & Remote Eye Windows Service~
+* ~Volumetric Capture Setup~
+* ~Calibration & Setup~
+* ~Volumetric Capture Application~
+* ~Troubleshooting~
 * [Synchronization Cables](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Synchronization-Cables)
 * [Multi View Player](https://github.com/VCL3D/VolumetricCapture/wiki/Multi-View-Player)
 * ~Synchronization Validation Tool~
