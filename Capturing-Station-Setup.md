@@ -2,6 +2,7 @@ Here you can find instructions regarding Hardware setup, and the assembly of the
 
 Parts List
 ===========
+_Same instructions apply using Kinect Azure sensor_
 
 To assemble the Capturing Station you will need:
 * 4 x Intel [Realsense D415 sensors](https://click.intel.com/intelr-realsensetm-depth-camera-d415.html).
