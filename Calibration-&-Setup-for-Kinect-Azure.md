@@ -4,7 +4,7 @@ To do so, please make sure that the default python of the system is one of versi
 
 # Multiple Camera Calibration
 
-This is a manual to guide you through the automatic spatial alignment of a multi-sensor setup c. The proposed method is reliant on an easily-assembled calibration structure which lifts the requirement of placing/gluing markers onto it. 
+This is a manual to guide you through the automatic spatial alignment of a multi-sensor setup. The proposed method is reliant on an easily-assembled calibration structure which lifts the requirement of placing/gluing markers onto it. 
 In essence, it includes two independent steps in order to achieve high quality estimations. Firstly, given as an input a quadraple of depth images it utilizes machine learning techniques to produce initial estimations. Secondly, towards further refining the initial results, a graph-based optimization scheme is used to maximize the overlap of point-clouds of neighboring viewpoints.
 
 ## Prerequisites 
