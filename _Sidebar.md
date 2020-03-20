@@ -26,7 +26,7 @@
 
 * [Home](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Home)
 * [Capturing Station Setup]()
-* [Capturer Setup]()
+* [Capturer Setup](https://github.com/VCL3D/VolumetricCapture/wiki/Capturer-Setup)
 * [Device Repository Tool](https://github.com/VCL3D/VolumetricCapture/wiki/%5B4.0%5D-Device-Repository-tool)
 * [Remote Eye & Remote Eye Windows Service]()
 * [Volumetric Capture Setup]()
