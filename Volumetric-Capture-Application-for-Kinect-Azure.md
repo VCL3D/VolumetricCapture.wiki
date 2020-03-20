@@ -81,13 +81,13 @@ The **Connected Devices** Widget, presents the bandwidth used from each connecte
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_cenn_dev_color_pickerpng.png" alt="accessibility text"></p>
 
 
-### 6. Viewport Control Widget
+### 4. Viewport Control Widget
 
 From the **Viewport Control** Widget can modify the main Viewport's parameters, like hide/show the Bounding Box, hide/show the Plane, switch from color per view to colored point cloud etc.
 
 <p align="center"><img src="https://github.com/VCL3D/VolumetricCapture/blob/master/doc/vol_cap_wiki_view_control.png" alt="accessibility text"></p>
 
-### 7. Record Widget
+### 5. Record Widget
 
 From the **Record Widget** you can record sequences and take snapshot of all the connected devices.
 You can select a name for the sequence or the snapshot you are going to capture, by typing the name that you desire in the text-field of each operation (_Record_ or _Snapshot_) and by hitting _Enter_.
@@ -100,7 +100,7 @@ You can select a name for the sequence or the snapshot you are going to capture,
 Then you can hit the "Start" Button to start recording a sequence, or the "Snapshot" Button to save a snapshot. The captured sequences and snapshots are saved in the **Data** folder, in the directory in which the **Volumetric Capture** application is installed.
 
 ## System Calibration
-We provide an easy calibration method analyzed [here](https://github.com/VCL3D/VolumetricCapture/wiki/Calibration-&-Setup).
+We provide an easy calibration method analyzed [here](https://github.com/VCL3D/VolumetricCapture/wiki/Calibration-&-Setup-for-Kinect-Azure).
 In order to calibrate the system you have to assemble the calibration structure and put it in the middle of the capturing space. 
 Open "Calibration"->"Configure" to visualize the calibration parameters (set **iterations** to maximum for optimal calibration). Then from the top toolbar you must select "Calibration"->"Capture" in order to capture snapshots of the depth stream. When snapshot capturing is finished, you must select "Calibration"->"Calibrate". The you should wait until the Calibration is finished and hit the "Load Latest" Button on the down-left side of the calibration pop-up.
 
