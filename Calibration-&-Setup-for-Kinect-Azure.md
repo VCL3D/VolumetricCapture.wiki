@@ -33,9 +33,11 @@ And this last image depicts the corresponding calibration procedure from the top
 
 ## Sensors Placement 
 
-The formerly placed calibration structure acts as the global coordinate system anchor. 
-- Importantly, all sensors are placed vertically (i.e., flipped 90<sup>o</sup> clockwise and connections are facing bottomwards) to enable the capturing of the object at closer distance exploiting sensor's wide horizontal field of view.
-- All viewpoints should target the middle of the structure in a way that the __structure is depicted at the center of the received images__ both horizontally and vertically. 
-- All sensors must be positioned at a __distance from the structure ranging from 1.75 to 2.2 meters__.
+The information below is out-of-date given the newly integrated volumetric alignment method and will be updated.
 
-- Finally, the __distance from the ground of all sensors must be between 1.1 and 1.5 meter__.
+~~The formerly placed calibration structure acts as the global coordinate system anchor.~~
+- ~~Importantly, all sensors are placed vertically (i.e., flipped 90<sup>o</sup> clockwise and connections are facing bottomwards) to enable the capturing of the object at closer distance exploiting sensor's wide horizontal field of view.~~
+- ~~All viewpoints should target the middle of the structure in a way that the __structure is depicted at the center of the received images__ both horizontally and vertically.~~
+- ~~All sensors must be positioned at a __distance from the structure ranging from 1.75 to 2.2 meters__.~~
+
+- ~~Finally, the __distance from the ground of all sensors must be between 1.1 and 1.5 meter__.~~
