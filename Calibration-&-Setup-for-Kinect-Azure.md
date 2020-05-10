@@ -1,6 +1,6 @@
 # Installation
 **After downloading the latest Release, the new calibration method must be installed**
-To do so, please make sure that the default python of the system is one of versions ** 3.5 , 3.6 , 3.7 **. Then navigate to `"path_to_volumetric_capture"/Data/Executables/Calibration/multisensor_calibration` and execute the command `python.exe install.py`. After the calibration installation, please place your __device_repository__ file under `"path_to_volumetric_capture"/Data/Executables/Calibration/multisensor_calibration/Resources/data`
+To do so, please make sure that the default python of the system is one of versions ** 3.5 , 3.6 , 3.7 **. Then navigate to `"path_to_volumetric_capture"/Data/Executables/Calibration/multisensor_calibration` and execute the command `python.exe install.py"`. After the calibration installation, please place your __device_repository__ file under `"path_to_volumetric_capture"/Data/Executables/Calibration/multisensor_calibration/Resources/data"`
 
 # Multiple Camera Calibration
 
