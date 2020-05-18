@@ -1,7 +1,5 @@
 Here you can find instructions regarding Hardware setup, and the assembly of the capturing station.
 
-_While the following instructions refer to the Intel Realsense D415 sensors,_ ***the same instructions apply using Kinect Azure sensor.***
-
 Parts List
 ===========
 
